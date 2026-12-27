@@ -1,0 +1,15 @@
+{
+ "schema_version": "1.0",
+ "items": [
+  {"id": "DS-CUST", "system": "SYS-CDB", "data_categories": ["personal", "contact"], "record_count": 420000, "contains_personal_information": true, "encrypted": true, "masked": false, "retention_limit_days": 2555, "oldest_record_age_days": 2100},
+  {"id": "DS-ORDERS", "system": "SYS-PAY", "data_categories": ["personal", "financial"], "record_count": 910000, "contains_personal_information": true, "encrypted": true, "masked": false, "retention_limit_days": 2555, "oldest_record_age_days": 1900},
+  {"id": "DS-LOY", "system": "SYS-LOY", "data_categories": ["personal", "behaviour"], "record_count": 260000, "contains_personal_information": true, "encrypted": true, "masked": false, "retention_limit_days": 1825, "oldest_record_age_days": 1700},
+  {"id": "DS-DWH", "system": "SYS-DWH", "data_categories": ["personal", "financial"], "record_count": 1200000, "contains_personal_information": true, "encrypted": true, "masked": false, "retention_limit_days": 2555, "oldest_record_age_days": 2900},
+  {"id": "DS-TEST", "system": "SYS-TDB", "data_categories": ["personal", "contact"], "record_count": 400000, "contains_personal_information": true, "encrypted": false, "masked": false, "retention_limit_days": 90, "oldest_record_age_days": 640},
+  {"id": "DS-HR", "system": "SYS-HR", "data_categories": ["personal", "financial", "health"], "record_count": 3200, "contains_personal_information": true, "encrypted": true, "masked": false, "retention_limit_days": 2555, "oldest_record_age_days": 2400},
+  {"id": "DS-FILES", "system": "SYS-FS", "data_categories": ["personal", "business"], "record_count": "unknown", "contains_personal_information": true, "encrypted": false, "masked": false, "retention_limit_days": 2555, "oldest_record_age_days": "unknown"},
+  {"id": "DS-TICKETS", "system": "SYS-SUP", "data_categories": ["personal", "contact"], "record_count": 85000, "contains_personal_information": true, "encrypted": true, "masked": false, "retention_limit_days": 730, "oldest_record_age_days": 1100},
+  {"id": "DS-BACKUP", "system": "SYS-BAK", "data_categories": ["personal", "financial"], "record_count": 1500000, "contains_personal_information": true, "encrypted": true, "masked": false, "retention_limit_days": 365, "oldest_record_age_days": 330},
+  {"id": "DS-MKT", "system": "SYS-MKT", "data_categories": ["personal", "contact"], "record_count": 300000, "contains_personal_information": true, "encrypted": true, "masked": false, "retention_limit_days": 730, "oldest_record_age_days": 500}
+ ]
+}

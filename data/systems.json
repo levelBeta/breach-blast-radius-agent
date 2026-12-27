@@ -1,0 +1,21 @@
+{
+ "schema_version": "1.0",
+ "as_of": "2026-12-01",
+ "items": [
+  {"id": "SYS-WEB", "name": "Online store", "role": "application", "environment": "production", "internet_exposed": true, "patch_status": "unpatched", "advisory_id": "FICT-ADV-0001", "owner": "E-commerce team", "supplier_managed": false},
+  {"id": "SYS-PAY", "name": "Order service", "role": "application", "environment": "production", "internet_exposed": false, "patch_status": "patched", "advisory_id": null, "owner": "E-commerce team", "supplier_managed": false},
+  {"id": "SYS-CDB", "name": "Customer database", "role": "database", "environment": "production", "internet_exposed": false, "patch_status": "patched", "advisory_id": null, "owner": "Data team", "supplier_managed": false},
+  {"id": "SYS-LOY", "name": "Loyalty platform", "role": "application", "environment": "production", "internet_exposed": true, "patch_status": "patched", "advisory_id": null, "owner": "Marketing team", "supplier_managed": false},
+  {"id": "SYS-DWH", "name": "Data warehouse", "role": "warehouse", "environment": "production", "internet_exposed": false, "patch_status": "patched", "advisory_id": null, "owner": "Data team", "supplier_managed": false},
+  {"id": "SYS-TDB", "name": "Test customer database", "role": "database", "environment": "test", "internet_exposed": false, "patch_status": "unpatched", "advisory_id": "FICT-ADV-0002", "owner": "Development team", "supplier_managed": false},
+  {"id": "SYS-DEV", "name": "Build server", "role": "application", "environment": "test", "internet_exposed": false, "patch_status": "patched", "advisory_id": null, "owner": "Development team", "supplier_managed": false},
+  {"id": "SYS-HR", "name": "HR system", "role": "application", "environment": "production", "internet_exposed": false, "patch_status": "patched", "advisory_id": null, "owner": "People team", "supplier_managed": false},
+  {"id": "SYS-FS", "name": "File share", "role": "file_share", "environment": "production", "internet_exposed": false, "patch_status": "patched", "advisory_id": null, "owner": "IT team", "supplier_managed": false},
+  {"id": "SYS-SUP", "name": "Support desk", "role": "support_desk", "environment": "production", "internet_exposed": true, "patch_status": "patched", "advisory_id": null, "owner": "Service team", "supplier_managed": true},
+  {"id": "SYS-IDP", "name": "Identity provider", "role": "identity_provider", "environment": "production", "internet_exposed": true, "patch_status": "patched", "advisory_id": null, "owner": "IT team", "supplier_managed": false},
+  {"id": "SYS-BAK", "name": "Backups", "role": "backup", "environment": "production", "internet_exposed": false, "patch_status": "patched", "advisory_id": null, "owner": "IT team", "supplier_managed": false},
+  {"id": "SYS-POS", "name": "Point of sale service", "role": "application", "environment": "production", "internet_exposed": false, "patch_status": "patched", "advisory_id": null, "owner": "Store systems team", "supplier_managed": false},
+  {"id": "SYS-MKT", "name": "Email marketing tool", "role": "application", "environment": "production", "internet_exposed": true, "patch_status": "patched", "advisory_id": null, "owner": "Marketing team", "supplier_managed": true},
+  {"id": "SYS-ANL", "name": "Reporting portal", "role": "application", "environment": "production", "internet_exposed": false, "patch_status": "patched", "advisory_id": null, "owner": "Data team", "supplier_managed": false}
+ ]
+}

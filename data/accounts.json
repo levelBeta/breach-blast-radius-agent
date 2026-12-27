@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0",
+ "items": [
+  {"id": "ACC-ALEX", "type": "person", "mfa_enabled": true, "last_used": "2026-11-30"},
+  {"id": "ACC-BLAIR", "type": "person", "mfa_enabled": true, "last_used": "2026-11-29"},
+  {"id": "ACC-CASEY", "type": "person", "mfa_enabled": false, "last_used": "2026-11-28"},
+  {"id": "ACC-DREW", "type": "person", "mfa_enabled": true, "last_used": "2026-11-30"},
+  {"id": "ACC-EDEN", "type": "person", "mfa_enabled": true, "last_used": "2026-11-27"},
+  {"id": "ACC-FINN", "type": "person", "mfa_enabled": true, "last_used": "2026-11-30"},
+  {"id": "ACC-GALE", "type": "person", "mfa_enabled": true, "last_used": "2026-11-26"},
+  {"id": "ACC-HART", "type": "person", "mfa_enabled": true, "last_used": "2026-11-30"},
+  {"id": "ACC-JAY", "type": "person", "mfa_enabled": true, "last_used": "2026-11-25"},
+  {"id": "ACC-KIT", "type": "person", "mfa_enabled": false, "last_used": "2026-11-30"},
+  {"id": "ACC-OLDADMIN", "type": "person", "mfa_enabled": false, "last_used": "2026-03-02"},
+  {"id": "ACC-SUPPLIER", "type": "supplier", "mfa_enabled": false, "last_used": "2026-11-29"},
+  {"id": "SVC-WEB", "type": "service", "mfa_enabled": false, "last_used": "2026-12-01"},
+  {"id": "SVC-ORDER", "type": "service", "mfa_enabled": false, "last_used": "2026-12-01"},
+  {"id": "SVC-LOY", "type": "service", "mfa_enabled": false, "last_used": "2026-12-01"},
+  {"id": "SVC-ETL", "type": "service", "mfa_enabled": false, "last_used": "2026-12-01"},
+  {"id": "SVC-BACKUP", "type": "service", "mfa_enabled": false, "last_used": "2026-12-01"},
+  {"id": "SVC-BUILD", "type": "service", "mfa_enabled": false, "last_used": "2026-11-30"},
+  {"id": "SVC-POS", "type": "service", "mfa_enabled": false, "last_used": "2026-12-01"},
+  {"id": "SVC-MKT", "type": "service", "mfa_enabled": false, "last_used": "2026-11-30"}
+ ]
+}

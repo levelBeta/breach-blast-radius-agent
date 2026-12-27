@@ -1,0 +1,15 @@
+{
+ "schema_version": "1.0",
+ "items": [
+  {"id": "FIX-01", "description": "Patch the online store", "effort": "low", "changes": [{"op": "set", "target": "SYS-WEB", "field": "patch_status", "value": "patched"}]},
+  {"id": "FIX-02", "description": "Mask the test customer data", "effort": "medium", "changes": [{"op": "set", "target": "DS-TEST", "field": "masked", "value": true}]},
+  {"id": "FIX-03", "description": "Enable MFA on the supplier account", "effort": "low", "changes": [{"op": "set", "target": "ACC-SUPPLIER", "field": "mfa_enabled", "value": true}]},
+  {"id": "FIX-04", "description": "Disable the unused admin account", "effort": "low", "changes": [{"op": "disable_account", "account": "ACC-OLDADMIN"}]},
+  {"id": "FIX-05", "description": "Remove support desk access to the loyalty service account", "effort": "medium", "changes": [{"op": "remove_edge", "edge": "E-02"}]},
+  {"id": "FIX-06", "description": "Remove build account admin over the online store", "effort": "medium", "changes": [{"op": "remove_edge", "edge": "E-13"}]},
+  {"id": "FIX-07", "description": "Remove web server network access to the build server", "effort": "medium", "changes": [{"op": "remove_edge", "edge": "E-10"}]},
+  {"id": "FIX-08", "description": "Remove file share access to the backup service account", "effort": "medium", "changes": [{"op": "remove_edge", "edge": "E-37"}]},
+  {"id": "FIX-09", "description": "Encrypt the file share", "effort": "high", "changes": [{"op": "set", "target": "DS-FILES", "field": "encrypted", "value": true}]},
+  {"id": "FIX-10", "description": "Remove web service account access to customer records", "effort": "high", "changes": [{"op": "remove_edge", "edge": "E-07"}]}
+ ]
+}
